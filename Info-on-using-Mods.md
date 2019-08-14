@@ -12,7 +12,7 @@ Mods list:
 - EssentialsX
 
 # FAWE (Fast Asynchronous World Edit)
-* [Main wiki](https://github.com/boy0001/FastAsyncWorldedit/wiki)
+* **[Main wiki](https://github.com/boy0001/FastAsyncWorldedit/wiki)**
 * [Patterns](https://github.com/boy0001/FastAsyncWorldedit/wiki/WorldEdit-and-FAWE-patterns)
   * A Pattern is a block or combination of blocks which get placed in the world or fill some region. Commands like `set`, `sphere` and others accept patterns to specify what material(s) should be used for construction.
   * An example pattern to place obsidian and glowstone is `10%obsidian,90%glowstone`. Another is `piston[facing=east]`.
@@ -26,10 +26,10 @@ Mods list:
 
 
 # Multiverse 2
-* [Multiverse-Wiki](https://github.com/Multiverse/Multiverse-Core/wiki)
+* **[Multiverse-Wiki](https://github.com/Multiverse/Multiverse-Core/wiki)**
 
 # EssentialsX
-* [Wiki](https://github.com/EssentialsX/Essentials/wiki)
+* **[Wiki](https://github.com/EssentialsX/Essentials/wiki)**
 * Customize your chat colors:
   * `/nick &aBob` will make "Bob" your nickname using the formatting code `&a`
   * Use [this page](https://minecraft.gamepedia.com/Formatting_codes) to see formatting codes but **be sure** to use `&` instead of `§` to change your nickname color.
