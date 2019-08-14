@@ -18,5 +18,8 @@ Mods list:
   * An example pattern to place obsidian and glowstone is `10%obsidian,90%glowstone`. Another is `piston[facing=east]`.
   * Advanced patterns using # can modify block data instead of whole blocks, or even have different behavior depending on whether or not a mask is matched.
 * [Masks](https://github.com/boy0001/FastAsyncWorldedit/wiki/WorldEdit---FAWE-mask-list)
-  * A Mask is like a filter that specifies a set of blocks that a command should apply to. 
+  * A Mask is like a filter that specifies a set of blocks that a command should apply to.
+  * the `copy` command can accept a mask argument to filter which blocks are actually copied; most construction commands (eg, `replace`), use a mask to decide whether or not a block should be changed.
+  * Ex: To create a hemisphere above ground, use the pattern called `#mask` to only change air blocks: 
+    * `//hsphere #mask[0][sea_lantern][#existing] 10`
 * [Brushes](https://github.com/boy0001/FastAsyncWorldedit/wiki/Brushes)
