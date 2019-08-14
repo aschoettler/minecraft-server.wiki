@@ -23,3 +23,13 @@ Mods list:
   * Ex: To create a hemisphere above ground, use the pattern called `#mask` to only change air blocks: 
     * `//hsphere #mask[0][sea_lantern][#existing] 10`
 * [Brushes](https://github.com/boy0001/FastAsyncWorldedit/wiki/Brushes)
+
+
+# Multiverse 2
+* [Multiverse-Wiki](https://github.com/Multiverse/Multiverse-Core/wiki)
+
+# EssentialsX
+* [Wiki](https://github.com/EssentialsX/Essentials/wiki)
+* Customize your chat colors:
+  * `/nick &aBob` will make "Bob" your nickname using the formatting code `&a`
+  * Use [this page](https://minecraft.gamepedia.com/Formatting_codes) to see formatting codes but **be sure** to use `&` instead of `§` to change your nickname color.
